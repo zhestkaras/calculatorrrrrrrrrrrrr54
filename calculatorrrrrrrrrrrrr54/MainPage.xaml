@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="calculatorrrrrrrrrrrrr54.MainPage">
+
+    <Grid RowDefinitions="Auto,Auto,*,*,*,*, *, *, *, *, *"
+          ColumnDefinitions="*,*,*,*,*"
+          Padding="10"     
+          BackgroundColor="Black">
+        <Label x:Name="DisplayLable"
+              Grid.Row="1"
+              Grid.ColumnSpan="4" TextColor="White"
+              Text="{Binding Countstring}"
+              FontSize="48">
+        </Label>
+        <Label x:Name="History"  Grid.Row="0" TextColor="White"
+ Grid.ColumnSpan="4"
+ FontSize="20" Text="{Binding HistoryString}" >
+
+        </Label>
+       
+        <Button x:Name="ClearButton"
+                Grid.Row="6" Grid.Column="0" Clicked="CClick" Text="C" Background="DarkRed" TextColor="White"/>
+        <Button x:Name="Plus"
+        Grid.Row="8" Grid.Column="3" Clicked="PlusClick" Text="+"  Background="DarkRed" TextColor="White"/>
+        <Button x:Name="Minus"
+Grid.Row="9" Grid.Column="3" Clicked="MinusClick" Text="-"  Background="DarkRed" TextColor="White"/>
+        <Button x:Name="Divide"
+Grid.Row="10" Grid.Column="3" Clicked="DivideClick" Text="/"  Background="DarkRed" TextColor="White"/>
+          <Button x:Name="SQRT"
+                Grid.Row="8" Grid.Column="4" Clicked="SQRTcLICK" Text="√"  Background="DarkRed" TextColor="White"/>
+        
+        <Button x:Name="Multiply"
+Grid.Row="7" Grid.Column="3" Clicked="MultiplyClick" Text="*"  Background="DarkRed" TextColor="White" />
+        <Button x:Name="Drob"
+        Grid.Row="7" Grid.Column="4" Clicked="DrobClick" Text="1/x"  Background="DarkRed" TextColor="White"/>
+        <Button x:Name="Button7"
+Grid.Row="7" Grid.Column="0" Clicked="Button7Click" Text="7"  Background="Maroon" TextColor="White"/>
+        <Button x:Name="Button8"
+                Grid.Row="7" Grid.Column="1" Clicked="Button8Click" Text="8"   Background="Maroon" TextColor="White"/>
+        <Button x:Name="Button9"
+        Grid.Row="7" Grid.Column="2" Clicked="Button9Click" Text="9"  Background="Maroon" TextColor="White"/>
+
+
+        <Button x:Name="Button4" Grid.Row="8" Grid.Column="0" Clicked="Button4Click" Text="4"  Background="Maroon" TextColor="White" />
+        <Button x:Name="Button5"
+Grid.Row="8" Grid.Column="1" Clicked="Button5Click" Text="5"  Background="Maroon"/>
+        <Button x:Name="Button6"
+Grid.Row="8" Grid.Column="2" Clicked="Button6Click" Text="6"   Background="Maroon" />
+        <Button x:Name="Precent"
+Grid.Row="9" Grid.Column="4" Clicked="PrecentClick" Text="%"  Background="DarkRed" TextColor="White"/>
+   <Button x:Name="PlusMinus"
+        Grid.Row="10" Grid.Column="0" Clicked="PlusMinusClick" Text="±"  Background="DarkRed" TextColor="White"/>
+
+        <Button x:Name="Button1"
+                Grid.Row="9" Grid.Column="0" Clicked="Button1Click" Text="1"  Background="Maroon"/>
+        <Button x:Name="Button2"
+        Grid.Row="9" Grid.Column="1" Clicked="Button2Click" Text="2"  Background="Maroon" />
+        <Button x:Name="Button3"
+Grid.Row="9" Grid.Column="2" Clicked="Button3Click" Text="3" Background="Maroon"/>
+        <Button x:Name="Stepen"
+Grid.Row="6" Grid.Column="4" Clicked="StepenClick" Text="x²"  Background="DarkRed" TextColor="White"/>
+<Button x:Name="CE"
+        Grid.Row="6" Grid.Column="1" Clicked="CEClick" Text="CE"  Background="DarkRed" TextColor="White"/>
+
+        <Button x:Name="Button0"
+                Grid.Row="10" Grid.Column="1" Clicked="Button0Click" Text="0"  Background="Maroon"/>
+        <Button x:Name="Decimal"
+        Grid.Row="10" Grid.Column="2" Clicked="DecimalClick" Text=","  Background="DarkRed" TextColor="White" />
+        <Button x:Name="Equal"
+Grid.Row="10" Grid.Column="4" Clicked="EqualClick" Text="="  Background="DarkRed" TextColor="White"/>
+        <Button x:Name="Cube"
+Grid.Row="6" Grid.Column="3" Clicked="CubeClick" Text="x³"  Background="DarkRed" TextColor="White"/>
+ <Button x:Name="xⁿ"
+        Grid.Row="6" Grid.Column="2" Clicked="xⁿclick" Text="⌫"  Background="DarkRed" TextColor="White"/>
+               
+
+    </Grid>
+</ContentPage>
